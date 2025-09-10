@@ -1,0 +1,6 @@
+@BuyNest.API_HostAddress = http://localhost:5195
+
+GET {{BuyNest.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
